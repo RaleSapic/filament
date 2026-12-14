@@ -44,7 +44,7 @@ require (
 	gopkg.in/yaml.v3 v3.0.1
 )
 
-require github.com/galaxy-io/latchkey v0.4.0 // indirect
+require github.com/galaxy-io/latchkey v0.4.0
 
 require (
 	cel.dev/expr v0.25.2 // indirect
